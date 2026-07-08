@@ -77,6 +77,18 @@
   p.lead{color:var(--muted);max-width:70ch;margin:0 0 14px}
   p.lead b{color:var(--text);font-weight:600}
 
+  /* stats band */
+  .stats-band{padding:34px 0 30px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  @media(max-width:620px){.stats{grid-template-columns:repeat(2,1fr)}}
+  .stat-tile{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+             padding:18px 14px;text-align:center}
+  .stat-tile .num{display:block;font-family:var(--mono);font-size:clamp(22px,4vw,30px);
+                  font-weight:700;color:var(--accent);letter-spacing:-.5px}
+  .stat-tile .lbl{display:block;margin-top:4px;font-size:12px;color:var(--muted)}
+  .stats-note{text-align:center;font-family:var(--mono);font-size:11px;color:var(--dim);
+              margin:12px 0 0}
+
   /* skills */
   .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   @media(max-width:720px){.skills{grid-template-columns:1fr}}
@@ -174,6 +186,18 @@
     </div>
   </div>
 </header>
+
+<section class="stats-band">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat-tile"><span class="num">1.4k</span><span class="lbl">Commits</span></div>
+      <div class="stat-tile"><span class="num">161</span><span class="lbl">Pull Requests</span></div>
+      <div class="stat-tile"><span class="num">125</span><span class="lbl">Issues</span></div>
+      <div class="stat-tile"><span class="num">7 yrs</span><span class="lbl">Experience</span></div>
+    </div>
+    <p class="stats-note">// across public + private repos</p>
+  </div>
+</section>
 
 <section id="about">
   <div class="wrap">
