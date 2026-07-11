@@ -4,25 +4,33 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Justine Clemente — Senior Data Scientist</title>
-<meta name="description" content="Justine Clemente — Senior Data Scientist. Full-stack ML, NLP, GenAI and data engineering. CADS Sunrise Award, Top Data Scientist in ASEAN.">
+<meta name="description" content="Senior Data Scientist Justine Clemente builds reliable NLP, machine learning, data engineering, and GenAI products in Manila.">
+<meta name="theme-color" content="#0b0f14">
+<link rel="canonical" href="https://jstnclmnt.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Justine Clemente — Senior Data Scientist">
+<meta property="og:description" content="Reliable NLP, machine learning, data engineering, and GenAI products built from first question to production.">
+<meta property="og:url" content="https://jstnclmnt.github.io/">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#0b0f14; --bg-2:#0f151c; --panel:#111922; --line:#1d2a36;
-    --text:#c9d6e2; --muted:#788799; --dim:#54637a;
-    --accent:#00e5a0; --accent-2:#38bdf8; --amber:#ffb454;
+    --text:#d7e0e8; --muted:#98a7b8; --dim:#7b8998;
+    --accent:#00e5a0; --accent-2:#38bdf8;
     --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
     --sans:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.65;
+  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.7;
        -webkit-font-smoothing:antialiased;overflow-x:hidden}
   a{color:var(--accent-2);text-decoration:none}
   a:hover{color:var(--accent)}
-  .wrap{max-width:960px;margin:0 auto;padding:0 22px}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:3px}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
   ::selection{background:var(--accent);color:#04120c}
 
   /* top bar */
@@ -31,88 +39,86 @@
   nav .wrap{display:flex;align-items:center;justify-content:space-between;height:54px}
   nav .brand{font-family:var(--mono);font-weight:700;color:var(--text);font-size:14px}
   nav .brand .dot{color:var(--accent)}
-  nav .links{display:flex;gap:20px;font-family:var(--mono);font-size:13px}
+  nav .links{display:flex;gap:22px;font-family:var(--mono);font-size:13px}
   nav .links a{color:var(--muted)}
   nav .links a:hover{color:var(--accent)}
-  @media(max-width:620px){nav .links{display:none}}
+  @media(max-width:620px){
+    nav .links{gap:16px}
+    nav .links .optional{display:none}
+  }
 
-  /* hero terminal */
-  header{padding:64px 0 40px;background:
-     radial-gradient(900px 380px at 80% -60px,rgba(0,229,160,.08),transparent 60%),
-     radial-gradient(700px 340px at 0% 0%,rgba(56,189,248,.06),transparent 55%)}
-  .term{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;
-        box-shadow:0 24px 60px -30px rgba(0,0,0,.8)}
-  .term-bar{display:flex;align-items:center;gap:8px;padding:11px 14px;background:var(--bg-2);
-            border-bottom:1px solid var(--line)}
-  .term-bar .b{width:12px;height:12px;border-radius:50%}
-  .b.r{background:#ff5f56}.b.y{background:#ffbd2e}.b.g{background:#27c93f}
-  .term-bar .t{margin-left:8px;font-family:var(--mono);font-size:12px;color:var(--dim)}
-  .term-body{padding:22px 22px 26px;font-family:var(--mono);font-size:14.5px}
-  .term-body .cmt{color:var(--dim)}
-  .term-body .prompt{color:var(--accent)}
-  .term-body .path{color:var(--accent-2)}
-  .term-body h1{font-family:var(--sans);font-size:clamp(28px,5vw,42px);margin:14px 0 6px;
-                color:#fff;letter-spacing:-.5px}
-  .term-body .role{font-family:var(--sans);color:var(--muted);font-size:clamp(15px,2.4vw,18px);margin:0 0 18px}
-  .term-body .role b{color:var(--accent)}
-  .kv{display:block;color:var(--text)}
-  .kv .k{color:var(--amber)}
-  .kv .s{color:var(--dim)}
-  .kv .v{color:var(--text)}
-  .caret{display:inline-block;width:9px;height:17px;background:var(--accent);margin-left:2px;
-         vertical-align:-3px;animation:blink 1.1s steps(1) infinite}
-  @keyframes blink{50%{opacity:0}}
+  /* hero */
+  header{padding:88px 0 72px;background:
+     radial-gradient(900px 420px at 82% -80px,rgba(0,229,160,.09),transparent 62%),
+     radial-gradient(700px 360px at 0% 0%,rgba(56,189,248,.06),transparent 58%)}
+  .hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(240px,.7fr);gap:64px;
+        align-items:end}
+  .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+           color:var(--accent);margin:0 0 18px}
+  .hero h1{font-size:clamp(42px,6.5vw,72px);line-height:1.02;letter-spacing:-2px;color:#fff;
+           max-width:12ch;margin:0 0 24px}
+  .hero .lead{font-size:clamp(18px,2.1vw,22px);line-height:1.55;color:var(--text);max-width:650px;
+              margin:0}
+  .hero .note{font-size:15px;color:var(--muted);max-width:66ch;margin:18px 0 0}
+  .hero-facts{border-left:1px solid var(--line);padding-left:28px;display:grid;gap:22px}
+  .fact{display:grid;gap:2px}
+  .fact strong{font-family:var(--mono);font-size:21px;color:#fff}
+  .fact span{font-size:12px;color:var(--muted)}
+  @media(max-width:760px){
+    header{padding:64px 0 54px}
+    .hero{grid-template-columns:1fr;gap:36px}
+    .hero h1{max-width:13ch;letter-spacing:-1.4px}
+    .hero-facts{border-left:0;border-top:1px solid var(--line);padding:24px 0 0;
+                grid-template-columns:repeat(3,1fr);gap:16px}
+  }
+  @media(max-width:460px){
+    .hero h1{font-size:40px}
+    .hero-facts{grid-template-columns:1fr 1fr}
+    .fact:last-child{grid-column:1/-1}
+  }
   .cta{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
-  .cta a{font-family:var(--mono);font-size:13px;padding:9px 15px;border-radius:8px;
+  .cta a{font-size:13px;font-weight:600;padding:10px 16px;border-radius:8px;
          border:1px solid var(--line);color:var(--text);background:var(--bg-2)}
   .cta a:hover{border-color:var(--accent);color:var(--accent)}
   .cta a.primary{background:var(--accent);color:#04120c;border-color:var(--accent);font-weight:700}
   .cta a.primary:hover{background:#00c98d;color:#04120c}
 
   /* sections */
-  section{padding:52px 0;border-top:1px solid var(--line)}
-  .sec-h{font-family:var(--mono);font-size:13px;color:var(--accent);margin:0 0 6px;letter-spacing:.5px}
-  .sec-h::before{content:"// "}
-  h2{font-size:clamp(22px,3.4vw,28px);margin:0 0 26px;color:#fff;letter-spacing:-.4px}
-  p.lead{color:var(--muted);max-width:70ch;margin:0 0 14px}
-  p.lead b{color:var(--text);font-weight:600}
-
-  /* stats band */
-  .stats-band{padding:34px 0 30px}
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-  @media(max-width:620px){.stats{grid-template-columns:repeat(2,1fr)}}
-  .stat-tile{background:var(--panel);border:1px solid var(--line);border-radius:10px;
-             padding:18px 14px;text-align:center}
-  .stat-tile .num{display:block;font-family:var(--mono);font-size:clamp(22px,4vw,30px);
-                  font-weight:700;color:var(--accent);letter-spacing:-.5px}
-  .stat-tile .lbl{display:block;margin-top:4px;font-size:12px;color:var(--muted)}
-  .stats-note{text-align:center;font-family:var(--mono);font-size:11px;color:var(--dim);
-              margin:12px 0 0}
+  section{padding:70px 0;border-top:1px solid var(--line);scroll-margin-top:54px}
+  .sec-h{font-family:var(--mono);font-size:12px;color:var(--accent);margin:0 0 10px;
+         letter-spacing:.12em;text-transform:uppercase}
+  h2{font-size:clamp(26px,3.4vw,34px);margin:0 0 28px;color:#fff;letter-spacing:-.7px}
+  p.lead{color:var(--muted);max-width:72ch;margin:0 0 16px;font-size:16px}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px}
+  .about-grid p{margin-top:0}
+  @media(max-width:720px){.about-grid{grid-template-columns:1fr;gap:0}}
 
   /* skills */
   .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   @media(max-width:720px){.skills{grid-template-columns:1fr}}
-  .skill{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}
-  .skill h3{font-family:var(--mono);font-size:13px;color:var(--accent-2);margin:0 0 10px}
+  .skill{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px}
+  .skill h3{font-size:15px;color:#fff;margin:0 0 14px}
   .skill .tags{display:flex;flex-wrap:wrap;gap:7px}
-  .tag{font-family:var(--mono);font-size:11.5px;color:var(--text);background:var(--bg-2);
+  .tag{font-family:var(--mono);font-size:11px;color:var(--muted);background:var(--bg-2);
        border:1px solid var(--line);border-radius:6px;padding:4px 8px}
 
   /* projects */
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
   @media(max-width:720px){.grid{grid-template-columns:1fr}}
-  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px;
-        transition:border-color .18s,transform .18s;position:relative}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;
+        transition:border-color .18s,transform .18s}
   .card:hover{border-color:var(--accent);transform:translateY(-2px)}
-  .card .ic{font-size:20px}
-  .card h3{font-size:16px;margin:8px 0 8px;color:#fff}
-  .card p{color:var(--muted);font-size:13.5px;margin:0 0 12px}
+  .card .kicker{font-family:var(--mono);font-size:10.5px;text-transform:uppercase;
+                letter-spacing:.1em;color:var(--accent-2)}
+  .card h3{display:flex;align-items:baseline;gap:.55em;font-size:18px;margin:10px 0 10px;
+           color:#fff;line-height:1.35}
+  .card h3 .pemoji{flex:none;font-size:1em;line-height:1;
+                   font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif}
+  .card p{color:var(--muted);font-size:14px;margin:0 0 18px}
+  .card .outcome{font-family:var(--mono);font-size:12px;color:var(--accent);margin-bottom:14px}
   .card .meta{display:flex;flex-wrap:wrap;gap:6px}
   .card .meta span{font-family:var(--mono);font-size:11px;color:var(--accent-2);
                    background:rgba(56,189,248,.08);border-radius:5px;padding:3px 7px}
-  .card .stat{position:absolute;top:18px;right:18px;font-family:var(--mono);font-size:11px;
-              color:var(--accent);background:rgba(0,229,160,.08);border:1px solid rgba(0,229,160,.25);
-              border-radius:20px;padding:3px 9px}
 
   /* timeline */
   .tl{position:relative;padding-left:26px}
@@ -127,91 +133,150 @@
   /* recognition */
   .awards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   @media(max-width:620px){.awards{grid-template-columns:1fr}}
-  .award{display:flex;gap:12px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);
-         border-radius:10px;padding:16px}
-  .award .e{font-size:20px}
+  .award{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}
   .award b{color:#fff}
   .award span{color:var(--muted);font-size:13px}
 
   /* contact */
-  .contact{text-align:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;
-           padding:38px 22px}
+  .contact{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:38px}
   .contact h2{margin-bottom:10px}
-  .contact p{color:var(--muted);max-width:52ch;margin:0 auto 20px}
-  .contact .cta{justify-content:center}
+  .contact p{color:var(--muted);max-width:58ch;margin:0 0 20px}
+  .contact .sec-h{color:var(--accent);margin-bottom:10px}
 
   footer{padding:30px 0 46px;text-align:center}
-  footer .wrap{font-family:var(--mono);font-size:12px;color:var(--dim)}
+  footer .wrap{font-size:12px;color:var(--dim)}
+  @media(max-width:520px){.contact{padding:28px 22px}}
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .card{transition:none}
+    .card:hover{transform:none}
+  }
 </style>
 </head>
 <body>
 
-<nav>
+<nav aria-label="Primary navigation">
   <div class="wrap">
-    <div class="brand">justine<span class="dot">.</span>clemente</div>
+    <a class="brand" href="#top">justine<span class="dot">.</span>clemente</a>
     <div class="links">
-      <a href="#about">about</a>
-      <a href="#skills">skills</a>
       <a href="#work">work</a>
-      <a href="#experience">experience</a>
+      <a class="optional" href="#about">about</a>
+      <a class="optional" href="#skills">skills</a>
+      <a class="optional" href="#experience">experience</a>
       <a href="#contact">contact</a>
     </div>
   </div>
 </nav>
 
-<header>
+<header id="top">
   <div class="wrap">
-    <div class="term">
-      <div class="term-bar">
-        <span class="b r"></span><span class="b y"></span><span class="b g"></span>
-        <span class="t">justine@datascience: ~/whoami</span>
-      </div>
-      <div class="term-body">
-        <div class="cmt"># Senior Data Scientist — full-stack ML · NLP · GenAI · Data Engineering</div>
-        <div><span class="prompt">justine@ds</span>:<span class="path">~</span>$ whoami</div>
-        <h1>Justine Clemente</h1>
-        <p class="role">I ship <b>data products end to end</b> — the model, the pipelines around it,
-          the deployment, and the way results reach the people who act on them.</p>
-        <div class="kv"><span class="k">roots</span><span class="s"> = </span><span class="v">"NLP — entity resolution, text classification, conversational AI"</span></div>
-        <div class="kv"><span class="k">focus</span><span class="s"> = </span><span class="v">["GenAI/LLM", "RAG", "Text-to-SQL", "agentic systems"]</span></div>
-        <div class="kv"><span class="k">also</span><span class="s">  = </span><span class="v">["forecasting", "propensity", "data engineering", "MLOps"]</span></div>
-        <div class="kv"><span class="k">award</span><span class="s"> = </span><span class="v">"CADS Sunrise — Top Data Scientist in ASEAN"</span><span class="caret"></span></div>
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Senior Data Scientist · Manila</p>
+        <h1>I build data products people can trust.</h1>
+        <p class="lead">From early transformer NLP to applied machine learning and production GenAI,
+          I turn unclear business questions into systems people can use.</p>
+        <p class="note">At RingCentral, I own projects from the first conversation through deployment
+          and support. My recent work spans analytics assistants, record linkage, migration tooling,
+          and reporting used by senior leaders.</p>
         <div class="cta">
-          <a class="primary" href="#work">View work</a>
-          <a href="https://github.com/JstnClmnt" target="_blank" rel="noopener">GitHub</a>
+          <a class="primary" href="#work">View selected work</a>
           <a href="https://linkedin.com/in/justineclemente" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="mailto:justinegc28@gmail.com">Email</a>
+          <a href="https://github.com/JstnClmnt" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>
+      <aside class="hero-facts" aria-label="Career highlights">
+        <div class="fact">
+          <strong>7 years</strong>
+          <span>building data products</span>
+        </div>
+        <div class="fact">
+          <strong>5 years</strong>
+          <span>as the sole data scientist supporting the analytics organization</span>
+        </div>
+        <div class="fact">
+          <strong>2022</strong>
+          <span>CADS Sunrise Award</span>
+        </div>
+      </aside>
     </div>
   </div>
 </header>
 
-<section class="stats-band">
+<main>
+
+<section id="work">
   <div class="wrap">
-    <div class="stats">
-      <div class="stat-tile"><span class="num">1.4k</span><span class="lbl">Commits</span></div>
-      <div class="stat-tile"><span class="num">161</span><span class="lbl">Pull Requests</span></div>
-      <div class="stat-tile"><span class="num">125</span><span class="lbl">Issues</span></div>
-      <div class="stat-tile"><span class="num">7 yrs</span><span class="lbl">Experience</span></div>
+    <p class="sec-h">selected work</p>
+    <h2>What I've built</h2>
+    <p class="lead" style="margin-bottom:26px">Most of my recent work lives in a private enterprise
+      codebase. These case studies focus on the problem, the decisions behind the build, and what
+      shipped.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="kicker">Discovery · GenAI</div>
+        <h3><span class="pemoji" aria-hidden="true">🔎</span><span>Finding the right dashboard without guessing</span></h3>
+        <p>Teams knew the question they wanted to answer, but not which dashboard in a large catalog
+          held it. I built a two-pass Claude system that interprets the request, retrieves a match
+          through forced tool use, and verifies the result against the real catalog.</p>
+        <div class="outcome">97.5% top-1 (39/40) on a held-out set</div>
+        <div class="meta"><span>Claude</span><span>tool use</span><span>evaluation</span></div>
+      </div>
+      <div class="card">
+        <div class="kicker">Self-serve analytics</div>
+        <h3><span class="pemoji" aria-hidden="true">🗣️</span><span>Text-to-SQL for business teams</span></h3>
+        <p>I shipped a Streamlit assistant that lets people query Snowflake in plain English. It
+          blocks known invalid fields before generation, checks the SQL again afterward, and logs
+          queries for review and feedback.</p>
+        <div class="outcome">Used by about 50 people, including executives and senior leaders</div>
+        <div class="meta"><span>Streamlit</span><span>RAG</span><span>Snowflake</span><span>K8s</span></div>
+      </div>
+      <div class="card">
+        <div class="kicker">Record linkage · NLP</div>
+        <h3><span class="pemoji" aria-hidden="true">🔗</span><span>Reconciling customers without a shared key</span></h3>
+        <p>I combined TF-IDF and cosine similarity, fuzzy matching, and deterministic identifiers
+          into a weighted confidence score that an analyst could review. The matching threshold was
+          deliberately conservative because the results support a customer-database migration.</p>
+        <div class="outcome">Runs against a roughly 5.6M-row account base</div>
+        <div class="meta"><span>TF-IDF</span><span>fuzzy match</span><span>multiprocessing</span></div>
+      </div>
+      <div class="card">
+        <div class="kicker">Migration tooling</div>
+        <h3><span class="pemoji" aria-hidden="true">⚙️</span><span>Turning Alteryx workflows into reviewable SQL</span></h3>
+        <p>I built an LLM-assisted converter that parses workflow graphs, traces schemas, and
+          produces Hive/Impala SQL. Every generated query has to pass 25 automated checks that are
+          discovered from the workflows themselves rather than kept as a hardcoded list.</p>
+        <div class="outcome">27 workflows · ~16K lines · 25 automated checks</div>
+        <div class="meta"><span>LangChain</span><span>sqlglot</span><span>Hadoop</span></div>
+      </div>
+      <div class="card">
+        <div class="kicker">Decision support</div>
+        <h3><span class="pemoji" aria-hidden="true">📊</span><span>Reporting that stops when the data is stale</span></h3>
+        <p>I automated recurring reporting used by C-suite and VP leaders. Freshness checks stop a
+          run before a bad snapshot reaches a report, while the delivery layer handles PDF, Excel,
+          chat, and Google Drive outputs on schedule.</p>
+        <div class="outcome">10 delivery pipelines · ~300 Tableau dashboards</div>
+        <div class="meta"><span>Playwright</span><span>ReportLab</span><span>cron</span></div>
+      </div>
     </div>
-    <p class="stats-note">// across public + private repos</p>
   </div>
 </section>
 
 <section id="about">
   <div class="wrap">
     <p class="sec-h">about</p>
-    <h2>Generalist Senior Data Scientist with deep NLP roots</h2>
-    <p class="lead">Full-stack data scientist with <b>7 years</b> taking business problems from first
-      analysis to a deployed product. My background is in NLP, and I've grown into a generalist who
-      takes on whatever ML or DS problem a team brings — classical ML, data engineering, and GenAI/LLM
-      systems.</p>
-    <p class="lead">For the past 5 years I've been the <b>sole data scientist</b> across my analytics
-      organization, so I own each system end to end and partner with data engineers and analysts to
-      ship it. Several are read daily by senior leaders, which is why I build them to <b>fail safe</b>
-      rather than risk a wrong number. Part-time <b>M.S. Computer Science</b> candidate at De La Salle
-      University.</p>
+    <h2>NLP was the starting point, not the boundary.</h2>
+    <div class="about-grid">
+      <p class="lead">I started in NLP, working with transformer models like BERT years before ChatGPT
+        brought them into the mainstream. My early work covered language-model pretraining, text
+        classification, conversational AI, and entity resolution. Since then, I've grown into a
+        generalist working across machine learning, data engineering, and GenAI.</p>
+      <p class="lead">For the past five years, I've been the only data scientist supporting my
+        analytics organization. Several of the systems I own feed tools and reports used by senior
+        leaders, so I spend a lot of time on validation, safe failure modes, and the less glamorous
+        work that keeps a bad input from becoming a confident answer. I'm also completing an M.S. in
+        Computer Science part-time at De La Salle University.</p>
+    </div>
   </div>
 </section>
 
@@ -224,9 +289,10 @@
         <h3>ML &amp; NLP</h3>
         <div class="tags">
           <span class="tag">Entity resolution</span><span class="tag">Text classification</span>
-          <span class="tag">Sentiment</span><span class="tag">CSAT / churn</span>
-          <span class="tag">Forecasting</span><span class="tag">XGBoost</span>
-          <span class="tag">RandomForest</span><span class="tag">SVM</span><span class="tag">MLP</span>
+          <span class="tag">CSAT / churn</span><span class="tag">Forecasting</span>
+          <span class="tag">PyTorch</span><span class="tag">scikit-learn</span>
+          <span class="tag">XGBoost</span><span class="tag">Random Forest</span>
+          <span class="tag">SVM</span><span class="tag">MLP</span>
         </div>
       </div>
       <div class="skill">
@@ -234,9 +300,9 @@
         <div class="tags">
           <span class="tag">RAG</span><span class="tag">Text-to-SQL</span>
           <span class="tag">LangGraph</span><span class="tag">Agentic / tool use</span>
-          <span class="tag">Prompt eng.</span><span class="tag">Hallucination mitigation</span>
-          <span class="tag">Eval harnesses</span><span class="tag">LangChain</span>
-          <span class="tag">ChromaDB</span><span class="tag">Claude</span>
+          <span class="tag">Prompt engineering</span><span class="tag">Evaluation</span>
+          <span class="tag">Guardrails</span><span class="tag">Hallucination mitigation</span>
+          <span class="tag">LangChain</span><span class="tag">ChromaDB</span><span class="tag">Claude</span>
         </div>
       </div>
       <div class="skill">
@@ -245,74 +311,8 @@
           <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Snowflake</span>
           <span class="tag">Hive / Impala</span><span class="tag">ETL/ELT</span>
           <span class="tag">Docker</span><span class="tag">Kubernetes</span>
-          <span class="tag">pytest</span><span class="tag">Playwright</span>
-          <span class="tag">Streamlit</span><span class="tag">Tableau</span>
+          <span class="tag">pytest</span><span class="tag">Streamlit</span><span class="tag">Tableau</span>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="work">
-  <div class="wrap">
-    <p class="sec-h">featured</p>
-    <h2>Selected work</h2>
-    <p class="lead" style="margin-bottom:22px">Most of these ship inside a private enterprise codebase,
-      so the write-ups describe the systems rather than link source.</p>
-    <div class="grid">
-      <div class="card">
-        <span class="stat">97.5% top-1</span>
-        <div class="ic">🔎</div>
-        <h3>NL Dashboard Discovery Engine</h3>
-        <p>Maps a business question to the single best dashboard from a large catalog using Claude
-          forced tool use + post-validation against a corpus index — so it declines instead of
-          inventing a result. Two-pass pipeline, confidence-based model escalation, reproducible eval
-          harness (0% false-decline on a held-out set).</p>
-        <div class="meta"><span>Claude</span><span>tool use</span><span>eval harness</span></div>
-      </div>
-      <div class="card">
-        <span class="stat">~50 users</span>
-        <div class="ic">🗣️</div>
-        <h3>Text-to-SQL Analytics Assistant</h3>
-        <p>Plain-English querying over Snowflake for business users including executives. Streamlit +
-          Claude + ChromaDB RAG, with a two-layer hallucination-mitigation mechanism, deployed on
-          Docker / Kubernetes.</p>
-        <div class="meta"><span>Streamlit</span><span>RAG</span><span>Snowflake</span><span>K8s</span></div>
-      </div>
-      <div class="card">
-        <span class="stat">~5.6M rows</span>
-        <div class="ic">🔗</div>
-        <h3>Customer Entity Resolution (NLP)</h3>
-        <p>Record linkage across sources with no shared key. Blends TF-IDF/cosine, fuzzy/Levenshtein,
-          and deterministic keys into a weighted, human-reviewable confidence score. Powers a
-          customer-database migration, so it's strict by design.</p>
-        <div class="meta"><span>TF-IDF</span><span>fuzzy match</span><span>multiprocessing</span></div>
-      </div>
-      <div class="card">
-        <span class="stat">27 workflows</span>
-        <div class="ic">⚙️</div>
-        <h3>LLM-assisted Alteryx → SQL Migration</h3>
-        <p>Parses workflow graphs, traces schemas, and generates dialect-correct Hive/Impala SQL
-          (Claude · LangChain · sqlglot): ~16K lines guarded by 25 automated correctness gates, plus
-          an ETL pipeline into Snowflake and on-prem Hadoop.</p>
-        <div class="meta"><span>LangChain</span><span>sqlglot</span><span>Hadoop</span></div>
-      </div>
-      <div class="card">
-        <span class="stat">~300 dashboards</span>
-        <div class="ic">📊</div>
-        <h3>Automated Executive Reporting</h3>
-        <p>Snowflake → Python → chat/Drive pipelines that C-suite and VP leaders read daily. Pre-run
-          freshness gates halt a job on stale input rather than ship a wrong number. 10 Tableau
-          delivery pipelines push dashboards straight to leadership chats.</p>
-        <div class="meta"><span>Playwright</span><span>ReportLab</span><span>cron</span></div>
-      </div>
-      <div class="card">
-        <div class="ic">🧪</div>
-        <h3>Tagalog BERT <span style="font-family:var(--mono);font-size:11px;color:var(--accent)">· public</span></h3>
-        <p>Pretrained a Tagalog BERT language model from scratch (PyTorch, Hugging Face) for a
-          low-resource language and fine-tuned it for sentiment and multi-class text classification,
-          trained and served on Google Cloud AI Platform.</p>
-        <div class="meta"><span><a href="https://github.com/JstnClmnt/bert-huggingface" target="_blank" rel="noopener">repo →</a></span><span>PyTorch</span><span>Transformers</span></div>
       </div>
     </div>
   </div>
@@ -347,10 +347,10 @@
     <p class="sec-h">recognition</p>
     <h2>Awards &amp; recognition</h2>
     <div class="awards">
-      <div class="award"><span class="e">🏆</span><div><b>CADS Sunrise Award</b><br><span>Top Data Scientist in ASEAN</span></div></div>
-      <div class="award"><span class="e">🥈</span><div><b>2nd Place — AIM-MDM Hackathon</b><br><span>Mobilizing Development Mechanisms</span></div></div>
-      <div class="award"><span class="e">🎓</span><div><b>M.S. Computer Science</b><br><span>De La Salle University (expected 2026)</span></div></div>
-      <div class="award"><span class="e">📄</span><div><b>PCSC 2019 poster</b><br><span>Undergrad thesis: real-time sign-language → text interpreter</span></div></div>
+      <div class="award"><b><a href="https://blog.cads.ai/16-asean-youth-listed-as-top-data-talent-in-cads-sunrise-award/" target="_blank" rel="noopener">CADS Sunrise Award — Top Data Scientist in ASEAN</a></b><br><span>2022 recipient</span></div>
+      <div class="award"><b>2nd Place, AIM-MDM Hackathon</b><br><span>Mobilizing Development Mechanisms</span></div>
+      <div class="award"><b>M.S. Computer Science</b><br><span>De La Salle University · expected Dec 2026</span></div>
+      <div class="award"><b><a href="https://github.com/JstnClmnt/ASLRecognitionThesis" target="_blank" rel="noopener">PCSC 2019 thesis poster</a></b><br><span>Real-time sign-language-to-text interpreter</span></div>
     </div>
   </div>
 </section>
@@ -358,8 +358,10 @@
 <section id="contact">
   <div class="wrap">
     <div class="contact">
-      <h2>Let's build something</h2>
-      <p>Happy to connect on applied ML, NLP, and practical GenAI.</p>
+      <p class="sec-h">contact</p>
+      <h2>I'm always happy to compare notes.</h2>
+      <p>If you're working on applied ML, NLP, or practical GenAI, I'd be glad to hear what you're
+        building and share what I've learned.</p>
       <div class="cta">
         <a class="primary" href="mailto:justinegc28@gmail.com">justinegc28@gmail.com</a>
         <a href="https://github.com/JstnClmnt" target="_blank" rel="noopener">GitHub</a>
@@ -369,8 +371,10 @@
   </div>
 </section>
 
+</main>
+
 <footer>
-  <div class="wrap">$ built with HTML, CSS &amp; caffeine · © <span id="yr"></span> Justine Clemente</div>
+  <div class="wrap">© <span id="yr"></span> Justine Clemente · Manila, Philippines</div>
 </footer>
 
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
