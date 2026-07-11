@@ -233,10 +233,13 @@
       </div>
       <div class="card">
         <div class="kicker">Record linkage · NLP</div>
-        <h3><span class="pemoji" aria-hidden="true">🔗</span><span>Reconciling customers without a shared key</span></h3>
-        <p>I combined TF-IDF and cosine similarity, fuzzy matching, and deterministic identifiers
-          into a weighted confidence score that an analyst could review. The matching threshold was
-          deliberately conservative because the results support a customer-database migration.</p>
+        <h3><span class="pemoji" aria-hidden="true">🔗</span><span>Reconciling two customer bases so nobody gets lost in the migration</span></h3>
+        <p>A partner's customers were moving onto our platform, and the two customer bases overlapped
+          with no shared key between them. The matching is what decides who actually makes it
+          through: a customer the pipeline misses is a customer who falls out of the migration, and
+          the revenue goes with them. So I combined TF-IDF and cosine similarity, fuzzy matching, and
+          deterministic identifiers into a weighted confidence score, tuned strict and ranked for an
+          analyst to review.</p>
         <div class="outcome">Runs against a roughly 5.6M-row account base</div>
         <div class="meta"><span>TF-IDF</span><span>fuzzy match</span><span>multiprocessing</span></div>
       </div>
@@ -251,12 +254,15 @@
       </div>
       <div class="card">
         <div class="kicker">Decision support</div>
-        <h3><span class="pemoji" aria-hidden="true">📊</span><span>Reporting that stops when the data is stale</span></h3>
-        <p>I automated recurring reporting used by C-suite and VP leaders. Freshness checks stop a
-          run before a bad snapshot reaches a report, while the delivery layer handles PDF, Excel,
-          chat, and Google Drive outputs on schedule.</p>
-        <div class="outcome">10 delivery pipelines · ~300 Tableau dashboards</div>
-        <div class="meta"><span>Playwright</span><span>ReportLab</span><span>cron</span></div>
+        <h3><span class="pemoji" aria-hidden="true">📊</span><span>Executive reports that write themselves, without making things up</span></h3>
+        <p>I automated recurring reporting for C-suite and VP leaders, and Claude writes the
+          commentary on top of it: a read on each deal, a health summary, a top-signal callout for
+          chat. The rule that makes it safe to put in front of that audience is that the LLM writes
+          the prose and never the numbers — every figure is computed in Python and handed to the
+          model as fixed input. Freshness checks stop a run before stale data reaches a report, and
+          the daily executive report would rather not send at all than send an invented story.</p>
+        <div class="outcome">Read daily by C-suite and VP leaders · ~25% of analyst time freed</div>
+        <div class="meta"><span>Claude</span><span>Playwright</span><span>Snowflake</span><span>cron</span></div>
       </div>
     </div>
   </div>
